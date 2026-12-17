@@ -1,0 +1,24 @@
+{
+  "event_id": "evt-appt-2048-v2",
+  "appointment_id": "appt-2048",
+  "patient_id": "patient-731",
+  "state": "rescheduled",
+  "starts_at": "2026-09-18T09:30:00+08:00",
+  "clinic_name": "Harbor Cardiology",
+  "subscribers": [
+    {
+      "subscriber_id": "primary-patient",
+      "channel": "sms",
+      "destination": "+15550102030",
+      "operational_consent": true,
+      "contact_paused": false
+    },
+    {
+      "subscriber_id": "caregiver",
+      "channel": "email",
+      "destination": "caregiver@example.com",
+      "operational_consent": false,
+      "contact_paused": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# patient-safe-appointment-fanout-fanout-healthtech-python-a
+
+> Fan out consent-aware appointment updates through an idempotent managed queue.
+
+## What this repository proves
+
+User outcome: A consent gate and replay-safe queue publisher for operational appointment updates.
+Use case: appointment-notification-fanout
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `queue.publish`
+
+Infrai capabilities used: queue.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_appointment_notifier.py`, `tests/test_infrai.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
